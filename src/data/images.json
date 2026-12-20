@@ -1,0 +1,199 @@
+{
+  "breathahead/map": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 657
+  },
+  "breathahead/replay": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "breathahead/validation": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "claimgraph/graph-real": {
+    "widths": [
+      720,
+      1280
+    ],
+    "width": 1280,
+    "height": 800
+  },
+  "claimgraph/graph": {
+    "widths": [
+      720,
+      1280
+    ],
+    "width": 1280,
+    "height": 800
+  },
+  "claimgraph/library": {
+    "widths": [
+      720,
+      1280
+    ],
+    "width": 1280,
+    "height": 800
+  },
+  "claimgraph/pair": {
+    "widths": [
+      720,
+      1280
+    ],
+    "width": 1280,
+    "height": 800
+  },
+  "claimgraph/report": {
+    "widths": [
+      720,
+      1280
+    ],
+    "width": 1280,
+    "height": 800
+  },
+  "dailystride/activities": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "dailystride/coach": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1125
+  },
+  "dailystride/landing": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "dailystride/splits": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1125
+  },
+  "dpv-doc/attacked": {
+    "widths": [
+      341
+    ],
+    "width": 341,
+    "height": 512
+  },
+  "dpv-doc/clean": {
+    "widths": [
+      341
+    ],
+    "width": 341,
+    "height": 512
+  },
+  "dpv-doc/noise": {
+    "widths": [
+      341
+    ],
+    "width": 341,
+    "height": 512
+  },
+  "mergemate/builds": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "mergemate/dashboard": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1000
+  },
+  "mergemate/repositories": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 519
+  },
+  "mergemate/review-breaking": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1064
+  },
+  "mergemate/review-secrets": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 1064
+  },
+  "tallyline/case": {
+    "widths": [
+      720,
+      1440
+    ],
+    "width": 1440,
+    "height": 900
+  },
+  "tallyline/cases": {
+    "widths": [
+      720,
+      1440
+    ],
+    "width": 1440,
+    "height": 900
+  },
+  "tallyline/knowledge": {
+    "widths": [
+      720,
+      1440
+    ],
+    "width": 1440,
+    "height": 900
+  },
+  "tallyline/passage": {
+    "widths": [
+      720,
+      1440
+    ],
+    "width": 1440,
+    "height": 900
+  },
+  "tallyline/past-case": {
+    "widths": [
+      720,
+      1440
+    ],
+    "width": 1440,
+    "height": 900
+  }
+}

@@ -1,0 +1,110 @@
+@import 'tailwindcss';
+
+/* Short windows, such as a phone held sideways. */
+@custom-variant short (@media (max-height: 500px));
+
+@theme {
+  --font-sans: 'Schibsted Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  --color-ink: #101114;
+  --color-panel: #17191d;
+  --color-raised: #1e2126;
+  --color-line: #2a2d33;
+  --color-line-strong: #41454e;
+  --color-paper: #ecebe6;
+  --color-soft: #c3c2bc;
+  --color-mute: #9a9b9d;
+  --color-signal: #7ea6ff;
+  --color-bright: #ffffff;
+  --color-band: #141619;
+  --color-node: #17191d;
+  --color-node-core: #1c2740;
+  --color-node-store: #1e2126;
+  --color-node-line: #5b606b;
+  --color-wire: #7b808a;
+}
+
+/* Dark is the default. The button in the header sets data-theme on <html>. */
+[data-theme='light'] {
+  --color-ink: #f6f7f9;
+  --color-panel: #ffffff;
+  --color-raised: #e9ebf0;
+  --color-line: #dadde4;
+  --color-line-strong: #aeb4bf;
+  --color-paper: #15171c;
+  --color-soft: #3d414a;
+  --color-mute: #5d626c;
+  --color-signal: #2353c4;
+  --color-bright: #000000;
+  --color-band: #eceef2;
+  --color-node: #ffffff;
+  --color-node-core: #dfe8fd;
+  --color-node-store: #e9ebf0;
+  --color-node-line: #8d939f;
+  --color-wire: #747a86;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    &[data-theme='light'] { color-scheme: light; }
+    background: var(--color-ink);
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    @media (max-height: 500px) { scroll-padding-top: 4rem; }
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-paper);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    letter-spacing: -0.022em;
+    line-height: 1.12;
+    font-weight: 600;
+  }
+  p, li, dd, figcaption { text-wrap: pretty; }
+  button, [role='button'] { cursor: pointer; }
+  :focus-visible {
+    outline: 2px solid var(--color-signal);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection { background: #2f4f94; color: #fff; }
+}
+
+@utility wrap {
+  width: 100%;
+  max-width: 78rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+/* Text links: the underline is always there, and turns blue on hover. */
+@utility link {
+  text-decoration: underline;
+  text-decoration-color: var(--color-line-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  transition: text-decoration-color 0.2s, color 0.2s;
+  &:hover { text-decoration-color: var(--color-signal); color: var(--color-bright); }
+}
+
+/* Diagrams scroll sideways on narrow screens instead of shrinking until unreadable. */
+.diagram-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--color-line-strong) transparent; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+@media print {
+  html, body { background: #fff !important; color: #000 !important; font-size: 10.5pt; }
+  header, footer, .no-print { display: none !important; }
+  main * { color: #000 !important; border-color: #bbb !important; background: none !important; opacity: 1 !important; transform: none !important; }
+}
