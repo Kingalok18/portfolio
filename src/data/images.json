@@ -1,19 +1,27 @@
 {
-  "breathahead/map": {
+  "breathahead/corridor": {
     "widths": [
       720,
       1600
     ],
     "width": 1600,
-    "height": 657
+    "height": 648
   },
-  "breathahead/replay": {
+  "breathahead/noida": {
     "widths": [
       720,
       1600
     ],
     "width": 1600,
     "height": 1000
+  },
+  "breathahead/playbook": {
+    "widths": [
+      720,
+      1600
+    ],
+    "width": 1600,
+    "height": 711
   },
   "breathahead/validation": {
     "widths": [

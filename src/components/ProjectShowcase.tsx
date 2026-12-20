@@ -70,6 +70,7 @@ function Stage({ project }: { project: Project }) {
       </Reveal>
       <Reveal className="mt-10">
         <Highlights project={project} columns />
+        {/^Team/.test(project.role) && <p className="mt-8 text-soft">{project.role}</p>}
         <Stack project={project} />
         <Links project={project} />
       </Reveal>
@@ -151,25 +152,6 @@ function Evidence({ project }: { project: Project }) {
   )
 }
 
-/** A picture that runs edge to edge. */
-function Panorama({ project }: { project: Project }) {
-  return (
-    <div>
-      <div className="wrap"><Reveal><Heading project={project} /></Reveal></div>
-      <Reveal className="mx-auto mt-10 max-w-[110rem] 2xl:px-8">
-        <ShotButton shots={project.shots} index={0} sizes="100vw" caption={false} crop="aspect-[4/3] sm:aspect-[2.43/1] max-2xl:rounded-none max-2xl:border-x-0" />
-      </Reveal>
-      <Reveal className="wrap mt-4">
-        <p className="text-sm text-mute">{project.shots[0].caption}</p>
-        <div className="mt-10"><Highlights project={project} columns /></div>
-        <p className="mt-8 text-soft">{project.role}</p>
-        <Stack project={project} />
-        <Links project={project} />
-      </Reveal>
-    </div>
-  )
-}
-
 /** Three images that only make sense side by side. */
 function Triptych({ project }: { project: Project }) {
   return (
@@ -199,7 +181,7 @@ const layouts: Record<string, (p: { project: Project }) => ReactNode> = {
   dailystride: Blueprint,
   claimgraph: Split,
   tallyline: Evidence,
-  breathahead: Panorama,
+  breathahead: Stage,
   'dpv-doc': Triptych,
 }
 

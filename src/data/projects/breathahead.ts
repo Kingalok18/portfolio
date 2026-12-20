@@ -129,14 +129,19 @@ export const breathahead: Project = {
   shotNote: 'Replay of 1 November 2024, from real satellite and wind data.',
   shots: [
     {
-      id: 'breathahead/map',
-      alt: 'Satellite map of north India with fire detections across Punjab and Haryana and a smoke path to Delhi',
-      caption: 'Fires across Punjab and Haryana on 1 November 2024, with risk cells and a dashed smoke path to Delhi.',
+      id: 'breathahead/noida',
+      alt: 'BreathAhead dashboard showing 179 active fires and a high smoke risk for Noida, arriving in about 24 hours',
+      caption: 'The dashboard with Noida selected: 51 upwind fires, with smoke expected in about 24 hours.',
     },
     {
-      id: 'breathahead/replay',
-      alt: 'BreathAhead overview with 179 active fires and threat levels for Delhi-NCR areas',
-      caption: 'Threat levels and estimated arrival times for areas of Delhi-NCR.',
+      id: 'breathahead/corridor',
+      alt: 'Dark map of fires across Punjab and Haryana with risk cells and dashed smoke paths to Delhi-NCR',
+      caption: 'Fires across Punjab and Haryana, the risk grid and the smoke paths towards Delhi-NCR.',
+    },
+    {
+      id: 'breathahead/playbook',
+      alt: 'Suggested actions for schools, homes, vulnerable people and the city when the Noida threat level is high',
+      caption: 'Suggested actions for schools, homes and the city, based on the threat level.',
     },
     { id: 'breathahead/validation', alt: 'BreathAhead validation page comparing the model with two baselines', caption: 'Back-test results against two baselines.' },
   ],
