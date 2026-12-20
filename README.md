@@ -1,6 +1,6 @@
 # Portfolio: Alok Kumar Choubey
 
-Live site: https://portfolio-rcb-7ffe.vercel.app
+Live site: https://alokchoubey18.vercel.app
 
 A static portfolio site. There is no backend, no database and no API key.
 
